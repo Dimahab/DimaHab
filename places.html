@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101610">
+  <title>Каталог парков — Город в движение</title>
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/night.css"><link rel="stylesheet" href="css/theme.css"><script src="js/theme.js"></script>
+  <script src="js/places.js" defer></script>
+  <script src="js/metro-stations.js" defer></script>
+  <script src="js/matching.js" defer></script>
+<script src="js/motion.js" defer></script>
+<script src="js/services.js" defer></script>
+
+
+
+<script src="js/events.js" defer></script><script src="js/site-data.js" defer></script><script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><img src="images/runner.svg" alt=""></span> Город в движение</a>
+    <nav aria-label="Основная навигация"><a class="nav-link" href="index.html">Главная</a><a class="nav-link" href="choose.html">Подбор парка</a><a class="nav-link active" href="places.html">Все парки</a><a class="nav-link" href="events.html">Мероприятия</a></nav>
+  </header>
+  <main class="catalog-page">
+    <div class="page-intro"><p class="eyebrow">МОСКВА · ПАРКИ И СПОРТ</p><h1 id="catalog-title">Все парки</h1><p class="intro-copy" id="catalog-lead">Площадки, маршруты и спортивные услуги Москвы.</p></div>
+    <section hidden id="result-filters" class="catalog-filter-panel" aria-label="Фильтры каталога">
+      <div class="filter-panel-heading"><div><p class="eyebrow">ТОЧНЫЙ ПОДБОР</p><h2>Что тебе подходит?</h2><p>Можно выбрать несколько параметров сразу.</p></div><button id="clear-filters" class="clear-button" type="button">Сбросить всё <span>↺</span></button></div>
+      <div class="catalog-tools"><label class="select-wrap"><span>Вид спорта</span><select id="sport-filter"></select></label>
+<label class="select-wrap"><span>Станция метро</span><select id="metro-filter"></select></label>
+<label class="select-wrap"><span>Бюджет на занятие, ₽</span><input id="budget-filter" type="number" min="0" step="any" placeholder="Без ограничения"></label></div>
+      <p class="filter-hint">Расстояние считается по прямой. При одинаковой удалённости учитывается бюджет.</p>
+      <div id="active-filters" class="active-filters" aria-live="polite"></div>
+    </section>
+    <div class="results-top"><p id="results-count" aria-live="polite"></p><span id="results-sort-note" class="results-sort-note">Выбери метро, чтобы упорядочить по расстоянию</span></div>
+    <div id="catalog-places" class="park-feed"></div>
+    <p id="empty-state" class="empty-state" hidden>По этим условиям мест не нашлось. Убери один из фильтров или начни поиск заново.</p>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><img src="images/runner.svg" alt=""></span> Город в движение</a><span>Учебный проект · Москва</span><a href="index.html">На главную ↗</a><a href="https://www.openstreetmap.org/copyright">Станции: OpenStreetMap</a></footer>
+<script src="js/transition.js" defer></script></body>
+</html>

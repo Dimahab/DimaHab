@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101610">
+  <title>Город в движение — парки и спорт</title>
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/night.css"><link rel="stylesheet" href="css/theme.css"><script src="js/theme.js"></script><script src="js/places.js" defer></script><script src="js/metro-stations.js" defer></script><script src="js/events.js" defer></script><script src="js/matching.js" defer></script>
+<script src="js/motion.js" defer></script>
+<script src="js/services.js" defer></script>
+
+
+
+<script src="js/events.js" defer></script><script src="js/site-data.js" defer></script><script src="js/app.js" defer></script><script src="js/events-app.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="brand-lockup"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><img src="images/runner.svg" alt=""></span> Город в движение</a></div><nav aria-label="Основная навигация"><a class="nav-link" href="index.html">Главная</a><a class="nav-link active" href="choose.html">Подбор парка</a><a class="nav-link" href="places.html">Все парки</a><a class="nav-link" href="events.html">Мероприятия</a></nav></header>
+<main class="catalog-page"><div class="page-intro"><h1>Подбор парка</h1><p class="intro-copy">Укажи параметры, и мы найдём подходящие парки</p></div><section class="catalog-filter-panel"><form id="choose-form" class="choose-form"><label class="select-wrap">Вид спорта<select id="sport-filter"></select></label><label class="select-wrap">Станция метро<input id="metro-filter" type="text" list="metro-suggestions" placeholder="Введи или выбери станцию" autocomplete="off" spellcheck="false" aria-describedby="metro-help"><datalist id="metro-suggestions"></datalist></label><label class="select-wrap">Стоимость, ₽<input id="budget-filter" type="number" min="0" placeholder="Без ограничения"></label><button class="button button-dark" type="submit">Подобрать парк →</button></form><p id="metro-help" class="filter-hint">Начни вводить название станции и выбери подсказку. Расстояние считается по прямой. Бюджет сравнивается со стоимостью выбранного занятия.</p><button id="clear-filters" class="clear-button" type="button">Сбросить</button></section><div class="results-top"><p id="results-count"></p><span id="results-sort-note"></span><div class="rail-controls"><button id="results-prev" aria-label="Предыдущие парки">←</button><button id="results-next" aria-label="Следующие парки">→</button></div></div><div id="catalog-places" class="results-rail"></div><p id="empty-state" hidden>Подходящих парков пока нет. Измени параметры.</p></main>
+<footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><img src="images/runner.svg" alt=""></span> Город в движение</a><span>Учебный проект · Москва</span><a href="places.html">Все парки ↗</a><a href="https://www.openstreetmap.org/copyright">Данные станций: OpenStreetMap</a></footer>
+
+<script src="js/transition.js" defer></script></body></html>
