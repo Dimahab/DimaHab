@@ -1,0 +1,20 @@
+
+:root{--canvas:var(--theme-background);--paper:var(--theme-card);--ink:var(--theme-heading);--muted:var(--theme-muted);--line:var(--theme-border);--green:var(--theme-accent);--lime:var(--theme-accent)}
+body{background-color:var(--theme-background);color:var(--theme-heading)}
+.site-header{background:var(--theme-header)}
+h1,h2,h3{color:var(--theme-heading)}
+.button-dark,.hero-choose,.park-detail-tabs button[aria-selected=true]{background:var(--theme-button);border-color:var(--theme-button);color:var(--theme-buttonText)}
+.button-dark:not(:disabled):hover,.hero-choose:hover{background:color-mix(in srgb,var(--theme-button) 85%,var(--theme-heading));color:var(--theme-buttonText)}
+.hero-curve{border-bottom-color:var(--theme-decoration);filter:drop-shadow(0 0 9px var(--theme-glow))}
+.brand-mark{background:var(--theme-icon);mask:url("../images/runner.svg") center/contain no-repeat}
+.brand-mark img{opacity:0}
+.transition-orbit img{opacity:0}
+.transition-orbit:after{content:"";position:absolute;width:90px;height:90px;background:var(--theme-icon);mask:url("../images/runner.svg") center/contain no-repeat;animation:runner-dash .7s ease both}
+.transition-check{color:var(--theme-accent)}
+.hero-choose,.button-dark{box-shadow:0 0 20px color-mix(in srgb,var(--theme-glow) 12%,transparent)}
+
+.hero-curve{border-bottom-color:var(--theme-decoration)}
+.transition-orbit{border-color:color-mix(in srgb,var(--theme-glow) 30%,transparent);box-shadow:0 0 0 18px color-mix(in srgb,var(--theme-glow) 5%,transparent),0 0 0 36px color-mix(in srgb,var(--theme-glow) 3%,transparent)}
+.transition-orbit:before{background:linear-gradient(90deg,transparent,var(--theme-glow))}
+@keyframes button-wave{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--theme-glow) 45%,transparent)}100%{box-shadow:0 0 0 65px transparent}}
+.park-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-block:15px}.park-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}.park-gallery a{display:block}
