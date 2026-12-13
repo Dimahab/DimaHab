@@ -26,7 +26,7 @@
     target.innerHTML = '<a class="back-link" href="places.html">← Все парки</a><section class="not-found"><h1>Парк не найден</h1><a class="button button-dark" href="places.html">Открыть каталог</a></section>';
     return;
   }
-  document.title = place.name + " — Город в движение";
+  document.title = place.name + " — Город в движении";
 
   const serviceData = typeof parkServices === "undefined" ? {} : parkServices[place.id] || {};
   const services = serviceData.services || [];

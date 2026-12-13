@@ -142,7 +142,7 @@
     
     
     
-    document.title = "Подбор парка — Город в движение";
+    document.title = "Подбор парка — Город в движении";
     fillSelect(sport,filterSports(),"Любой спорт");
     $("metro-suggestions").innerHTML=stationNames.map(name=>`<option value="${esc(name)}"></option>`).join("");
     const stationKey = value => norm(value).replace(/ё/g,"е").replace(/\s+/g," ");
